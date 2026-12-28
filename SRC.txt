@@ -1,0 +1,4 @@
+https://www.youtube.com/watch?v=vzGllw18DkA
+
+for the API key example use this insted:
+https://api.frankfurter.dev/v1/latest?base=USD

@@ -1,0 +1,141 @@
+/* Shared by every page in this folder. Change the look from these variables. */
+:root {
+	--page: #eef2f1;
+	--card: #ffffff;
+	--text: #1d2b2a;
+	--muted: #5a6b69;
+	--line: #cdd8d6;
+	--accent: #0f766e;
+	--accent-dark: #0b5952;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 48px 16px;
+	background: var(--page);
+	color: var(--text);
+	font-family: system-ui, sans-serif;
+	line-height: 1.5;
+}
+
+nav,
+main {
+	max-width: 480px;
+	margin: 0 auto;
+}
+
+nav {
+	margin-bottom: 12px;
+}
+
+main {
+	padding: 32px;
+	background: var(--card);
+	border: 1px solid var(--line);
+	border-radius: 12px;
+}
+
+h1 {
+	margin: 0 0 20px;
+	line-height: 1.2;
+}
+
+a {
+	color: var(--accent);
+}
+
+/* Forms */
+form {
+	display: flex;
+	gap: 8px;
+}
+
+input,
+select,
+button {
+	padding: 10px 14px;
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	background: var(--card);
+	color: var(--text);
+	font: inherit;
+}
+
+input[type="text"] {
+	flex: 1;
+	min-width: 0;
+}
+
+button,
+input[type="submit"] {
+	border-color: var(--accent);
+	background: var(--accent);
+	color: #ffffff;
+	cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover {
+	background: var(--accent-dark);
+}
+
+input[type="submit"]:disabled {
+	opacity: 0.45;
+	cursor: not-allowed;
+}
+
+:focus-visible {
+	outline: 3px solid var(--accent);
+	outline-offset: 2px;
+}
+
+/* tasks.html */
+#tasks {
+	margin: 0 0 20px;
+	padding: 0;
+	list-style: none;
+}
+
+#tasks li {
+	padding: 10px 0;
+	border-bottom: 1px solid var(--line);
+	overflow-wrap: anywhere;
+}
+
+/* currency.html */
+#result {
+	min-height: 1.5em;
+	margin-top: 20px;
+	font-size: 1.25rem;
+	font-weight: 600;
+}
+
+/* index.html */
+.pages {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.pages li + li {
+	border-top: 1px solid var(--line);
+}
+
+.pages a {
+	display: block;
+	padding: 14px 0;
+	text-decoration: none;
+}
+
+.pages a:hover strong {
+	text-decoration: underline;
+}
+
+.pages span {
+	display: block;
+	color: var(--muted);
+}

@@ -1,16 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<title>Color!</title>
-		<script>
-			document.addEventListener("DOMContentLoaded", function() {
-				document.querySelector('select').onchange = function() {
-					document.querySelector('#hello').style.color = this.value;	
-				}
-			});
-		</script>
-	</head>
-	<body>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Color!</title>
+	<link rel="stylesheet" href="styles.css">
+	<script src="color.js"></script>
+</head>
+<body>
+	<nav><a href="index.html">&larr; All pages</a></nav>
+	<main>
 		<h1 id="hello">Hello!</h1>
 		<select>
 			<option value="black">black</option>
@@ -18,5 +17,6 @@
 			<option value="blue">Blue</option>
 			<option value="green">Green</option>
 		</select>
-	</body>
+	</main>
+</body>
 </html>

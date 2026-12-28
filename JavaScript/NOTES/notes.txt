@@ -1,0 +1,25 @@
+* JS was made to run in the browser (client side), so a page can react without asking the server each time. It does that by changing the DOM, the browser's live tree of the page's elements.
+
+- API (Application Programming Interface): a set of rules for asking another program for data. Your page sends a request to a URL, and that server answers.
+- JSON (JavaScript Object Notation): a text format for writing that data as key: value pairs.
+- How they relate: the API is how you ask, and JSON is usually the format of the answer. An API can use other formats, but JSON is the most common.
+
+{
+    "origin": { "city": "New York", "code": "JFK" },
+    "destination": { "city": "London", "code": "LHR" },
+    "duration": 415
+}
+
+* how this works:
+ fetch("https://api.frankfurter.dev/v1/latest?base=USD")
+              .then(response => response.json())
+              .then(data => {
+                  console.log(data);
+              });
+
+- Simple English: the API sends a letter; response is the closed envelope, and .json() opens it and makes the content usable.
+- Technical: this is parsing (deserialization). You did the same in Webserv: your HttpParser turned raw bytes from the socket into a C++ object with fields you could use.
+- so .json takes the respoce that is might still coming and return a promise with the body of the http responce as js obejct.
+- SRC: https://developer.mozilla.org/en-US/docs/Web/API/Response/json
+-  data is a JS object holding what the API returned, so data.rates.EUR gives you the euro rate.
+
